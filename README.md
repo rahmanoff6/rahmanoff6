@@ -10,11 +10,7 @@
 <tr>
 <td width="62%" align="center" valign="top">
 
-<p><img src="assets/spacer40.svg" width="1" alt=""/><img src="assets/icti.png" height="55" align="absmiddle" alt="ICTI"/>&nbsp;&nbsp;<img src="assets/founder.svg" width="230" align="absmiddle" alt="Founder &amp; CEO"/></p>
-
-<h3>International Cybersecurity and Technology Investigation</h3>
-
-<img src="assets/icti_details.svg" width="476" alt="Our work encompasses cybersecurity research, software engineering, programming, artificial intelligence, network and systems technologies, and emerging developments across the digital landscape. Focus Areas: Cybersecurity, Threat Intelligence, Programming, Software Engineering, Artificial Intelligence, Emerging Technologies, Networks &amp; Systems, Defensive Operations. Our commitment is to technical integrity, responsible innovation, and the continuous advancement of cybersecurity and technology. Principles: Disclose Responsibly, Research Integrity, Innovation and Development."/>
+<img src="assets/icti_panel.svg" width="100%" alt="ICTI. Founder &amp; CEO. International Cybersecurity and Technology Investigation. Our work encompasses cybersecurity research, software engineering, programming, artificial intelligence, network and systems technologies, and emerging developments across the digital landscape. Focus Areas: Cybersecurity, Threat Intelligence, Programming, Software Engineering, Artificial Intelligence, Emerging Technologies, Networks &amp; Systems, Defensive Operations. Our commitment is to technical integrity, responsible innovation, and the continuous advancement of cybersecurity and technology. Principles: Disclose Responsibly, Research Integrity, Innovation and Development."/>
 
 </td>
 <td width="38%" align="center" valign="middle">
@@ -26,14 +22,9 @@
 </td>
 </tr>
 <tr>
-<td width="62%" align="center" valign="middle">
+<td colspan="2" align="center">
 
-<img src="assets/cra_about.svg" width="476" alt="Cyber Resilience Authority is an AI-assisted, local-first platform for cyber-threat triage with explainable results. It analyses URLs, emails and messages, images and videos, ransom notes, suspicious files and memory-dump features, and checks them against external threat intelligence when you ask it to. Modules: Command Center, URL Check, Email Analysis, Deepfake Detection, Ransomware Detection, Memory Forensics, Threat Intelligence, AI Models. Every result shows what was detected, the exact evidence, which method produced it and which checks passed or raised a flag. Built with its own ML models (PhishGuard, MemGuard, DeepEye) and a local LLM through Ollama."/>
-
-</td>
-<td width="38%" align="center" valign="middle">
-
-<img src="assets/cra_logo.svg" width="300" alt="Cyber Resilience Authority logo"/>
+<img src="assets/cra_panel.svg" width="100%" alt="Cyber Resilience Authority, under ICTI. Cyber Resilience Authority is an AI-assisted, local-first platform for cyber-threat triage with explainable results. It analyses URLs, emails and messages, images and videos, ransom notes, suspicious files and memory-dump features, and checks them against external threat intelligence when you ask it to. Modules: Command Center, URL Check, Email Analysis, Deepfake Detection, Ransomware Detection, Memory Forensics, Threat Intelligence, AI Models. Every result shows what was detected, the exact evidence, which method produced it and which checks passed or raised a flag. Built with its own ML models (PhishGuard, MemGuard, DeepEye) and a local LLM through Ollama."/>
 
 </td>
 </tr>
@@ -127,7 +118,7 @@
 </p>
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rahmanoff6&bg_color=0d1117&color=00D9F5&line=00F5A0&point=ffffff&area=true&area_color=7F00FF&hide_border=true&title_color=ffffff" width="100%" alt="Activity graph"/>
+<img src="assets/activity.svg" width="100%" alt="Activity graph"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer" width="100%" alt="footer"/>
