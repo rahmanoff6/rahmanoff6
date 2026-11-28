@@ -26,6 +26,18 @@
 </td>
 </tr>
 <tr>
+<td width="62%" align="center" valign="middle">
+
+<img src="assets/cra_about.svg" width="476" alt="Cyber Resilience Authority is an AI-assisted, local-first platform for cyber-threat triage with explainable results. It analyses URLs, emails and messages, images and videos, ransom notes, suspicious files and memory-dump features, and checks them against external threat intelligence when you ask it to. Modules: Command Center, URL Check, Email Analysis, Deepfake Detection, Ransomware Detection, Memory Forensics, Threat Intelligence, AI Models. Every result shows what was detected, the exact evidence, which method produced it and which checks passed or raised a flag. Built with its own ML models (PhishGuard, MemGuard, DeepEye) and a local LLM through Ollama."/>
+
+</td>
+<td width="38%" align="center" valign="middle">
+
+<img src="assets/cra_logo.svg" width="300" alt="Cyber Resilience Authority logo"/>
+
+</td>
+</tr>
+<tr>
 <td colspan="2" align="left" valign="top">
 
 <h1 align="center"><b>Personal Core Domains</b></h1>
