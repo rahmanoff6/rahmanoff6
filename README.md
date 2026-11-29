@@ -8,23 +8,16 @@
 
 <table>
 <tr>
-<td width="62%" align="center" valign="top">
+<td colspan="2" align="center">
 
-<img src="assets/icti_panel.svg" width="100%" alt="ICTI. Founder &amp; CEO. International Cybersecurity and Technology Investigation. Our work encompasses cybersecurity research, software engineering, programming, artificial intelligence, network and systems technologies, and emerging developments across the digital landscape. Focus Areas: Cybersecurity, Threat Intelligence, Programming, Software Engineering, Artificial Intelligence, Emerging Technologies, Networks &amp; Systems, Defensive Operations. Our commitment is to technical integrity, responsible innovation, and the continuous advancement of cybersecurity and technology. Principles: Disclose Responsibly, Research Integrity, Innovation and Development."/>
-
-</td>
-<td width="38%" align="center" valign="middle">
-
-<img src="https://media.giphy.com/media/077i6AULCXc0FKTj9s/giphy.gif" width="300" alt="digital padlock"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=00D9F5&center=true&vCenter=true&width=400&height=110&lines=%3E+Founder+%26+CEO+of+ICTI;%3E+building+CyberShield;%3E+labs%3A+TryHackMe%2C+HackTheBox%2C+LabEx%2C;%3E+ZTW26%2C+CyberClash;%3E+Reminder%3A;It's+not+good+to+be+different%2C;It's+better+to+be+different." alt="terminal"/>
+<img src="assets/icti_block.svg" width="100%" alt="ICTI. Founder &amp; CEO. International Cybersecurity and Technology Investigation. Our work encompasses cybersecurity research, software engineering, programming, artificial intelligence, network and systems technologies, and emerging developments across the digital landscape. Focus Areas: Cybersecurity, Threat Intelligence, Programming, Software Engineering, Artificial Intelligence, Emerging Technologies, Networks &amp; Systems, Defensive Operations. Our commitment is to technical integrity, responsible innovation, and the continuous advancement of cybersecurity and technology. Principles: Disclose Responsibly, Research Integrity, Innovation and Development. Animated padlock. &gt; Founder &amp; CEO of ICTI &gt; building CyberShield &gt; labs: TryHackMe, HackTheBox, LabEx, &gt; ZTW26, CyberClash &gt; Reminder: It&#x27;s not good to be different, It&#x27;s better to be different."/>
 
 </td>
 </tr>
 <tr>
 <td colspan="2" align="center">
 
-<img src="assets/cra_panel.svg" width="100%" alt="Cyber Resilience Authority, under ICTI. Cyber Resilience Authority is an AI-assisted, local-first platform for cyber-threat triage with explainable results. It analyses URLs, emails and messages, images and videos, ransom notes, suspicious files and memory-dump features, and checks them against external threat intelligence when you ask it to. Modules: Command Center, URL Check, Email Analysis, Deepfake Detection, Ransomware Detection, Memory Forensics, Threat Intelligence, AI Models. Every result shows what was detected, the exact evidence, which method produced it and which checks passed or raised a flag. Built with its own ML models (PhishGuard, MemGuard, DeepEye) and a local LLM through Ollama."/>
+<img src="assets/cra_panel2.svg" width="100%" alt="Cyber Resilience Authority, under ICTI. Cyber Resilience Authority is an AI-assisted, local-first platform for cyber-threat triage with explainable results. It analyses URLs, emails and messages, images and videos, ransom notes, suspicious files and memory-dump features, and checks them against external threat intelligence when you ask it to. Modules: Command Center, URL Check, Email Analysis, Deepfake Detection, Ransomware Detection, Memory Forensics, Threat Intelligence, AI Models. Every result shows what was detected, the exact evidence, which method produced it and which checks passed or raised a flag. Built with its own ML models (PhishGuard, MemGuard, DeepEye) and a local LLM through Ollama."/>
 
 </td>
 </tr>
