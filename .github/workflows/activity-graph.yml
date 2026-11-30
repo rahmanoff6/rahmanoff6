@@ -1,30 +1,47 @@
-# Redraws assets/activity.svg every 2 hours from GitHub's own contribution data.
+# Redraws assets/activity.svg and assets/streak.svg from GitHub's own contribution data.
+# Runs every 2 hours, and right after a push or a new repository when the push relay asks.
 # The script it runs is .github/scripts/activity_graph.py
 name: activity graph
 
 on:
   schedule:
-    - cron: "15 */2 * * *"   # every 2 hours, at 15 minutes past
+    - cron: "15 */2 * * *"   # every 2 hours, at 15 minutes past (backup for the relay)
   workflow_dispatch:
+    inputs:
+      wait:
+        description: "Seconds to wait so GitHub can count a new push"
+        required: false
+        default: "0"
 
 permissions:
   contents: write
+
+# several pushes in a row become one redraw
+concurrency:
+  group: activity-graph
+  cancel-in-progress: true
 
 jobs:
   draw:
     runs-on: ubuntu-latest
     steps:
+      - name: Give GitHub time to count a new push
+        env:
+          WAIT: ${{ inputs.wait || '0' }}
+        run: sleep "$WAIT"
       - uses: actions/checkout@v5
+        with:
+          ref: main
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - name: Draw the graph
+      - name: Draw the graph and the streak card
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python .github/scripts/activity_graph.py assets
-      - name: Save it if it changed
+      - name: Save them if they changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/activity.svg
-          git diff --cached --quiet || (git commit -m "Update activity graph" && git push)
+          git add assets/activity.svg assets/streak.svg
+          git diff --cached --quiet || (git commit -m "Update activity graph" && git pull --rebase origin main && git push)
