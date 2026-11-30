@@ -1,10 +1,10 @@
-# Redraws assets/activity.svg once a day from GitHub's own contribution data.
+# Redraws assets/activity.svg every 2 hours from GitHub's own contribution data.
 # The script it runs is .github/scripts/activity_graph.py
 name: activity graph
 
 on:
   schedule:
-    - cron: "15 19 * * *"   # 00:15 in Dushanbe
+    - cron: "15 */2 * * *"   # every 2 hours, at 15 minutes past
   workflow_dispatch:
 
 permissions:
