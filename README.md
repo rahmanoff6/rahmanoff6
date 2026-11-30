@@ -110,7 +110,7 @@
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com/?user=rahmanoff6&theme=dark&hide_border=true&background=0D1117&ring=00D9F5&fire=00F5A0&currStreakLabel=00D9F5&sideLabels=7F00FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" width="495" alt="Streak stats"/>
+<img src="assets/streak.svg" width="495" alt="Streak stats"/>
 </p>
 
 <p align="center">
