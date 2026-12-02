@@ -22,6 +22,8 @@
 
 <img src="assets/cra_plain.svg" width="100%" alt="Cyber Resilience Authority, under ICTI. Cyber Resilience Authority is an AI-assisted, local-first platform for cyber-threat triage with explainable results. It analyses URLs, emails and messages, images and videos, ransom notes, suspicious files and memory-dump features, and checks them against external threat intelligence when you ask it to. Modules: Command Center, URL Check, Email Analysis, Deepfake Detection, Ransomware Detection, Memory Forensics, Threat Intelligence, AI Models. Every result shows what was detected, the exact evidence, which method produced it and which checks passed or raised a flag. Built with its own ML models (PhishGuard, MemGuard, DeepEye) and a local LLM through Ollama."/>
 
+<p align="center"><a href="https://www.youtube.com/watch?v=9JEH4dDfvUs&t=31s">Watch the platform overview video</a></p>
+
 </td>
 </tr>
 <tr>
